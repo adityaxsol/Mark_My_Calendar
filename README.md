@@ -1,4 +1,4 @@
-# 📅 Gemini Schedule Sync (GAS)
+# 📅 Gemini Schedule Sync (GSS)
 
 > **Automated Class Schedule & Timetable Parser for Gmail and Google Calendar powered by Google Gemini AI and Google Apps Script.**
 
